@@ -1,0 +1,10 @@
+This a list of problems in the Java file, in order of importance (the biggest problems are on top):
+
+ * it's not really a class, but a collection of utility procedures ([see](http://www.yegor256.com/2015/03/09/objects-end-with-er.html))
+ * it is doing two many things at the same time: saving, loading, filtering
+ * the class is not thread-safe, despite the promise in JavaDoc
+ * there is an obvious code duplication in `getContent*` methods
+ * unicode filtering is done wrong, will break the content instead of filtering it
+ * variable names are very short and non-informative
+ * string concatenation is very ineffective in terms of performance
+ * input stream and output stream are not buffered
