@@ -12,3 +12,5 @@ This a list of problems in the Java file, in order of importance (the biggest pr
  * all non-modifiable variables should be `final`
  * `i += 1` is not the best method of variable increment
  * `file` is not prepended with `this.`
+
+If you miss all three problems listed at the top, we won't work with you.
