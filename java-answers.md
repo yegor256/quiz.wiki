@@ -9,6 +9,7 @@ This a list of problems in the Java file, in order of importance (the biggest pr
  * string concatenation is very ineffective in terms of performance
  * `while ((data = i.read()) > 0)` is a bad style, should be `while (true)` and then `break` inside
  * input stream and output stream are not buffered
+ * both streams are not closed after use
  * all non-modifiable variables should be `final`
  * `i += 1` is not the best method of variable increment
  * `file` is not prepended with `this.`
