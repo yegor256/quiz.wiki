@@ -14,4 +14,4 @@ This a list of problems in the Java file, in order of importance (the biggest pr
  * `i += 1` is not the best method of variable increment
  * `file` is not prepended with `this.`
 
-If you miss all these problems listed at the top, we won't work with you.
+If you miss first three problems, we won't work with you.
