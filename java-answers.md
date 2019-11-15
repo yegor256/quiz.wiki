@@ -13,7 +13,7 @@ This a list of problems in the Java file, in order of importance (the biggest pr
  * One-byte reading is ineffective, we should read to the memory buffer
  * Both streams are not closed after use
  * All non-modifiable variables should be `final`
- * `i += 1` is not the best method of variable increment
+ * `i += 1` is not the best method of variable increment, should be `++i`
  * `file` is not prepended with `this.`
 
 If you miss the first three problems, we won't work with you.
