@@ -3,6 +3,7 @@ This a list of problems in the Java file, in order of importance (the biggest pr
  * It's not really a class, but a collection of utility procedures ([see](http://www.yegor256.com/2015/03/09/objects-end-with-er.html))
  * It is doing two many things at the same time: saving, loading, filtering
  * There is an obvious code duplication in `getContent*` methods
+ * It is mutable, getters and setters should be removed and a constructor introduced
  * The class is not thread-safe, despite the promise in JavaDoc
  * Unicode filtering is done wrong, will break the content instead of filtering it
  * Variable names are very short and non-informative
