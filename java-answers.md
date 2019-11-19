@@ -10,6 +10,7 @@ This a list of problems in the Java file, in order of importance (the biggest pr
  * Unicode filtering is done wrong, will break the content instead of filtering it
  * Variable names are very short and non-informative
  * String concatenation is very ineffective in terms of performance
+ * It's better to use `Files.readAllBytes()` instead of manual reading/writing
  * `while ((data = i.read()) > 0)` is a bad style, should be `while (true)`
  * Input and output streams are not buffered
  * One-byte reading is ineffective, we should read to the memory buffer
